@@ -1,0 +1,486 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Dossier Weasley 1992</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Special+Elite&display=swap">
+<style>
+/* Concept : un parchemin d'enquête. Portail du Ministère, serment, puis carte du château dont les pièces se déverrouillent une à une. */
+:root {
+  --parch: #e8d9b3;
+  --parch-deep: #d6c192;
+  --paper: #f1e6c6;
+  --ink: #2a1c10;
+  --ink-soft: #5d4630;
+  --wax: #8a2a20;
+  --gold: #8f6a20;
+  --reply: #6b2b22;
+  --line: rgba(42, 28, 16, .28);
+  --f-display: "IM Fell English SC", "Iowan Old Style", Georgia, serif;
+  --f-body: "EB Garamond", "Iowan Old Style", Georgia, serif;
+  --f-hand: "IM Fell English", Georgia, serif;
+  --f-type: "Special Elite", "Courier New", monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(120, 78, 30, .22), transparent 38%),
+    radial-gradient(ellipse at 96% 30%, rgba(120, 78, 30, .16), transparent 34%),
+    radial-gradient(ellipse at 20% 98%, rgba(120, 78, 30, .24), transparent 40%),
+    var(--parch);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 18px;
+  line-height: 1.55;
+  padding-block: 20px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  min-height: 100%;
+}
+.wrap { max-width: 640px; margin-inline: auto; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 400; letter-spacing: .04em; text-wrap: balance; margin: 0; }
+p { margin: 0 0 .8em; }
+.type { font-family: var(--f-type); }
+.small { font-size: .84rem; }
+.muted { color: var(--ink-soft); }
+:focus-visible { outline: 2px solid var(--wax); outline-offset: 3px; }
+
+/* En-tête ministère */
+.letterhead { text-align: center; padding: 8px 0 18px; border-bottom: 1px solid var(--line); margin-bottom: 22px; }
+.seal { width: 72px; height: 72px; margin: 0 auto 10px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #b04a3c, var(--wax) 55%, #5e1a13); box-shadow: 0 2px 0 rgba(0,0,0,.25), inset 0 0 0 4px rgba(255,255,255,.08), inset 0 0 0 5px rgba(0,0,0,.18); display: grid; place-items: center; color: #f0d9c8; font-family: var(--f-display); font-size: 1.15rem; letter-spacing: .08em; }
+.org { font-family: var(--f-type); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; margin: 0; }
+.org + .org { color: var(--ink-soft); }
+.file-no { font-family: var(--f-type); font-size: .78rem; color: var(--ink-soft); margin-top: 8px; }
+
+/* Cartes d'écran */
+.sheet { background: var(--paper); border: 1px solid var(--line); border-radius: 3px; padding: 22px 20px; box-shadow: 0 1px 0 rgba(255,255,255,.4) inset, 0 10px 22px -14px rgba(42,28,16,.5); }
+.sheet h2 { font-size: 1.5rem; margin-bottom: 10px; }
+.stamp { display: inline-block; font-family: var(--f-type); text-transform: uppercase; letter-spacing: .16em; font-size: .82rem; color: var(--wax); border: 2px solid var(--wax); padding: 3px 12px; transform: rotate(-4deg); opacity: .85; margin-bottom: 14px; }
+
+form.code { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+label.lbl { display: block; width: 100%; font-family: var(--f-type); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+input[type="text"], select {
+  flex: 1 1 200px; min-width: 0; font: inherit; font-family: var(--f-type); font-size: 1rem; color: var(--ink);
+  background: rgba(255, 252, 240, .7); border: 1px solid var(--ink-soft); border-radius: 2px; padding: 10px 12px;
+}
+button, .btn {
+  font-family: var(--f-display); font-size: 1rem; letter-spacing: .06em; color: #f6ead2; background: var(--ink);
+  border: 0; border-radius: 2px; padding: 11px 18px; cursor: pointer; min-height: 44px;
+}
+button:hover { background: #46301c; }
+button.ghost { background: transparent; color: var(--ink-soft); border: 1px solid var(--line); font-size: .85rem; min-height: 36px; padding: 6px 12px; }
+.err { color: var(--wax); font-family: var(--f-type); font-size: .88rem; width: 100%; min-height: 1.2em; margin: 2px 0 0; }
+.hint { font-style: italic; color: var(--ink-soft); }
+
+/* Serment */
+.oath { font-family: var(--f-hand); font-style: italic; font-size: 1.25rem; line-height: 1.5; border-left: 3px solid var(--wax); padding-left: 14px; margin: 14px 0 18px; }
+
+/* Carte */
+.maptitle { text-align: center; margin-bottom: 6px; }
+.maptitle h1 { font-size: 1.7rem; }
+.maptitle p { font-family: var(--f-type); font-size: .76rem; letter-spacing: .1em; color: var(--ink-soft); text-transform: uppercase; }
+.progress { display: flex; justify-content: center; gap: 6px; margin: 8px 0 10px; }
+.progress i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--ink-soft); background: transparent; }
+.progress i.on { background: var(--wax); border-color: var(--wax); }
+.mapbox { background: rgba(255,250,232,.4); border: 1px solid var(--line); border-radius: 3px; padding: 6px; }
+svg.map { display: block; width: 100%; height: auto; max-height: 72vh; }
+.room { fill: rgba(250, 242, 215, .65); stroke: var(--ink); stroke-width: 1.6; transition: fill .2s; }
+.room.locked { fill: url(#hatch); stroke-dasharray: 4 3; stroke: var(--ink-soft); }
+.zone { cursor: pointer; }
+.zone:hover .room, .zone:focus-visible .room { fill: rgba(255, 244, 205, .95); }
+.zone.sel .room { stroke: var(--wax); stroke-width: 2.6; }
+.zone:focus-visible { outline: none; }
+.zone:focus-visible .room { stroke: var(--wax); stroke-width: 3; }
+.rl { font-family: var(--f-display); font-size: 11.5px; fill: var(--ink); text-anchor: middle; pointer-events: none; letter-spacing: .03em; }
+.rq { font-family: var(--f-hand); font-style: italic; font-size: 22px; fill: var(--ink-soft); text-anchor: middle; pointer-events: none; }
+.corr { fill: none; stroke: var(--ink-soft); stroke-width: 1.1; stroke-dasharray: 2 4; opacity: .8; }
+.walker-label { font-family: var(--f-hand); font-style: italic; font-size: 8.5px; fill: var(--ink-soft); }
+.compass text { font-family: var(--f-display); font-size: 10px; fill: var(--ink-soft); text-anchor: middle; }
+.maphint { text-align: center; font-style: italic; color: var(--ink-soft); margin: 8px 0 0; font-size: .95rem; }
+
+/* Panneau de zone */
+#panel { margin-top: 18px; }
+.zhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.zhead h2 { margin: 0; }
+.tag { font-family: var(--f-type); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+.fiche { font-family: var(--f-type); font-size: .85rem; border: 1px dashed var(--ink-soft); padding: 8px 12px; margin: 10px 0 14px; background: rgba(255,252,240,.45); }
+.fiche b { font-weight: 400; color: var(--wax); }
+.q { margin: 0 0 .85em; padding-left: 12px; border-left: 2px solid var(--line); }
+.who { display: block; font-family: var(--f-type); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+.timeline { list-style: none; padding: 0; margin: 10px 0 14px; font-family: var(--f-type); font-size: .88rem; }
+.timeline li { display: grid; grid-template-columns: 4.2rem 1fr; gap: 10px; padding: 5px 0; border-bottom: 1px dotted var(--line); }
+.timeline time { color: var(--wax); }
+.next { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-style: italic; }
+
+/* Journal */
+.journal { margin-top: 18px; background: #2c2018; color: #eadbb8; padding: 18px 16px; border-radius: 3px; }
+.journal h3 { font-size: 1.15rem; margin-bottom: 4px; color: #f1e3bd; }
+.page { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(234,219,184,.2); }
+.page .date { font-family: var(--f-type); font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: #b89b68; }
+.hw { font-family: var(--f-hand); font-style: italic; font-size: 1.1rem; margin: 4px 0 8px; }
+.rep { font-family: var(--f-hand); color: #e0a898; margin: 0 0 4px; animation: inkin 2.4s ease both; }
+@keyframes inkin { from { opacity: 0; filter: blur(3px); } to { opacity: 1; filter: blur(0); } }
+.journal input[type="text"] { background: rgba(0,0,0,.25); color: #f1e3bd; border-color: #8c7650; }
+.journal .err { color: #f0a090; }
+.journal button { background: #eadbb8; color: #2c2018; }
+.journal button:hover { background: #fff2cf; }
+.journal .lockedpage p { margin: 0 0 6px; color: #cdb88a; }
+
+/* Accusation */
+fieldset { border: 1px solid var(--line); border-radius: 3px; padding: 10px 14px 12px; margin: 0 0 14px; min-width: 0; }
+legend { font-family: var(--f-display); padding: 0 6px; font-size: 1.02rem; }
+.opt { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; min-height: 44px; }
+.opt input { margin-top: 6px; accent-color: var(--wax); width: 18px; height: 18px; flex: none; }
+.verdict { margin-top: 16px; }
+.verdict.good { border-left: 4px solid #3f6b34; padding-left: 14px; }
+.verdict.bad { border-left: 4px solid var(--wax); padding-left: 14px; }
+
+/* Carnet */
+details.notes { margin-top: 20px; }
+details.notes summary { font-family: var(--f-display); font-size: 1.1rem; cursor: pointer; padding: 8px 0; }
+details.notes ul { margin: 6px 0 0; padding-left: 1.1rem; }
+details.notes li { margin-bottom: .5em; }
+.foot { margin-top: 28px; text-align: center; }
+
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) { .walker { display: none; } .rep { animation: none; } }
+@media (max-width: 420px) { body { font-size: 17px; } .sheet { padding: 18px 14px; } }
+</style>
+
+<div class="wrap">
+
+  <!-- 1. Portail -->
+  <section id="v-portal" hidden>
+    <header class="letterhead">
+      <div class="seal" aria-hidden="true">B·A</div>
+      <p class="org">Ministère de la Magie</p>
+      <p class="org">Département de la Justice Magique · Bureau des Aurors</p>
+      <p class="file-no">Dossier n° 1992-C-0212 · 2 décembre 1992</p>
+    </header>
+    <div class="sheet">
+      <span class="stamp">Confidentiel</span>
+      <h2>Portail sécurisé</h2>
+      <p>Accès réservé aux Aurors habilités. Saisissez le mot de passe inscrit sur votre lettre de mission.</p>
+      <form class="code" id="f-portal" autocomplete="off">
+        <label class="lbl" for="portal-code">Mot de passe</label>
+        <input type="text" id="portal-code" inputmode="text" autocapitalize="characters" spellcheck="false" aria-describedby="portal-err">
+        <button type="submit">Ouvrir le dossier</button>
+        <p class="err" id="portal-err" role="alert"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2. Serment -->
+  <section id="v-oath" hidden>
+    <header class="letterhead">
+      <div class="seal" aria-hidden="true">B·A</div>
+      <p class="org">Accès accordé</p>
+      <p class="file-no">Enquêtrice Angie Migné · Gryffondor</p>
+    </header>
+    <div class="sheet">
+      <h2>Serment de l'enquêtrice</h2>
+      <p>Avant d'ouvrir la carte du château, chaque Auror prononce ce serment à voix haute, ou au moins dans sa tête.</p>
+      <p class="oath">« Je jure de tout consigner, de ne rien laisser dans l'ombre, et de n'accuser que sur preuves. »</p>
+      <button type="button" id="b-oath">Je le jure</button>
+    </div>
+  </section>
+
+  <!-- 3. Carte -->
+  <section id="v-app" hidden>
+    <div class="maptitle">
+      <h1>Plan de Poudlard</h1>
+      <p>Dossier 1992-C-0212 · Ginevra Weasley</p>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <div class="mapbox"><div id="map"></div></div>
+    <p class="maphint" id="maphint">Touchez une pièce pour l'examiner.</p>
+
+    <div id="panel" aria-live="polite"></div>
+
+    <details class="notes" id="notes"></details>
+
+    <div class="foot">
+      <button type="button" class="ghost" id="b-reset">Effacer ma progression</button>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  // Codes stockés en base64 (pas de mot de passe en clair dans la page).
+  var CODES = {
+    portal: 'RU5DUkU=', hagrid: 'Q09RUw==', lockhart: 'T1VCTEk=', biblio: 'NzIz',
+    dortoirs: 'TElPTg==', mimi: 'U0VSUEVOVA==', chambre: 'Rk9VUkNIRUxBTkc=',
+    p3: 'UExVTUU=', p4: 'U0VSUEVOVA=='
+  };
+  function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase().replace(/[^A-Z0-9]/g, ''); }
+  function check(key, val) { return norm(val) !== '' && btoa(norm(val)) === CODES[key]; }
+
+  var KEY = 'dossier-weasley-1992';
+  var S = { portal: false, sworn: false, open: { salle: true }, pages: {}, solved: false };
+  try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw); S = Object.assign(S, p); } } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+  function q(who, txt) { return '<p class="q"><span class="who">' + who + '</span>' + txt + '</p>'; }
+
+  var ZONES = [
+    { id: 'salle', name: 'Grande Salle', lines: ['Grande', 'Salle'], x: 20, y: 20, w: 190, h: 100,
+      note: 'Ginny a quitté la Grande Salle seule à 22 h 15, un petit carnet noir serré contre elle. Elle parlait toute seule en marchant.',
+      body: function () {
+        return '<div class="fiche">Pièce : <b>Rapport préliminaire</b> · Statut : <b>ouverte</b></div>' +
+        '<p>Ginevra Weasley, élève de première année, a disparu dans la nuit du 1<sup>er</sup> au 2 décembre. Voici la chronologie établie par le Bureau.</p>' +
+        '<ul class="timeline">' +
+        '<li><time>21 h 40</time><span>Dîner. Ginevra est assise à la table des Gryffondor.</span></li>' +
+        '<li><time>22 h 15</time><span>Elle quitte la salle, seule, « pour aller chercher quelque chose au dortoir ».</span></li>' +
+        '<li><time>23 h 00</time><span>Son lit est vide, ses affaires n\'ont pas bougé.</span></li>' +
+        '<li><time>23 h 30</time><span>Une inscription fraîche, tracée en rouge, est découverte dans le couloir du deuxième étage. Elle mentionne la Chambre.</span></li>' +
+        '</ul>' +
+        '<h3>Témoignages recueillis</h3>' +
+        q('Un préfet de Gryffondor', '« Je l\'ai vue sortir à 22 h 15. Elle était pâle, elle serrait un petit carnet noir contre elle. »') +
+        q('Le concierge', '« Pas un bruit ce soir-là, à part des gouttes d\'eau au deuxième étage. Beaucoup de gouttes. »') +
+        q('Une élève de Poufsouffle', '« Elle parlait toute seule en marchant, comme si elle répondait à quelqu\'un. »') +
+        '<p class="next">Suite de l\'enquête : le dossier papier contient une coupure de presse. Un mot de quatre lettres y revient. Entrez-le sur la carte pour ouvrir la cabane au bord du parc.</p>';
+      } },
+    { id: 'biblio', name: 'Bibliothèque', lines: ['Biblio-', 'thèque'], x: 230, y: 20, w: 110, h: 100,
+      hint: 'Le professeur Lockhart a cité un numéro de fiche d\'emprunt. Entrez-le en chiffres.',
+      note: 'Draco a un alibi confirmé par deux camarades. Il a vu Ginny parler à un carnet noir, avec une bête à crinière gravée sur la couverture.',
+      body: function () {
+        return '<div class="fiche">Suspect : <b>Draco Malefoy</b>, élève de Serpentard<br>Alibi déclaré : salle commune de Serpentard jusqu\'à minuit, <b>confirmé par deux camarades</b></div>' +
+        '<h3>Registre d\'emprunts, fiche n° 723</h3>' +
+        '<p class="fiche">« Les armoiries de Poudlard », emprunté par D. Malefoy, rendu le 1<sup>er</sup> décembre. Aucune mention de Ginevra Weasley dans le registre ce mois-ci.</p>' +
+        q('D. Malefoy', '« Vous ne trouverez rien contre moi. Je me suis couché à minuit, demandez à n\'importe qui. »') +
+        q('D. Malefoy', '« La petite Weasley ? Elle parlait toute seule dans les couloirs, à un carnet noir. Je l\'ai vue trois fois cette semaine. Elle riait et pleurait en même temps. Bizarre. »') +
+        q('D. Malefoy', '« Ce carnet, elle ne le lâchait jamais. Noir, avec une bête gravée sur la couverture. Une bête avec une crinière. »') +
+        '<p class="next">Le carnet est la clé. Il est entre vos mains, dans la pochette. Le mot gravé sur sa couverture ouvre les dortoirs.</p>';
+      } },
+    { id: 'lockhart', name: 'Bureau de Lockhart', lines: ['Bureau de', 'Lockhart'], x: 20, y: 150, w: 120, h: 90,
+      hint: 'Hagrid a prononcé le nom d\'un sortilège que Lockhart adore. Un seul mot.',
+      note: 'Lockhart dit être resté dans son bureau, mais personne ne peut le confirmer. Il oriente l\'enquête vers Draco (fiche 723).',
+      body: function () {
+        return '<div class="fiche">Suspect : <b>Gilderoy Lockhart</b>, professeur de Défense contre les forces du Mal<br>Alibi déclaré : dans son bureau jusqu\'à minuit · <b>aucun témoin</b></div>' +
+        q('G. Lockhart', '« Ma chère enquêtrice, vous voilà. Un sourire pour le dossier ? Non ? Dommage. »') +
+        q('G. Lockhart', '« J\'étais ici, bien sûr, à répondre à mon courrier d\'admirateurs. Jusqu\'à minuit. Deux cents photos signées, ça laisse des traces. »') +
+        q('G. Lockhart', '« Hagrid vous a dit que j\'étais près de sa cabane ? Il confond. Ou alors il a oublié. Ces gens-là n\'ont pas ma mémoire. »') +
+        q('G. Lockhart', '« Je suis un homme serviable, voyez-vous. Le jeune Malefoy traîne à la bibliothèque, ces temps-ci. Il a emprunté un ouvrage : fiche numéro sept cent vingt-trois. Allez voir de ce côté. »') +
+        '<p class="next">Observation de l\'Auror : aucune des photos signées n\'est datée.</p>';
+      } },
+    { id: 'mimi', name: 'Toilettes de Mimi', lines: ['Toilettes', 'de Mimi'], x: 160, y: 150, w: 80, h: 90,
+      hint: 'Le robinet de la carte papier cache une énigme. Sa réponse est le mot de passe.',
+      note: 'Mimi a vu Ginny, les yeux vides, parler à un lavabo dans une langue sifflante, le fourchelang. Le lavabo s\'est ouvert. Elle a disparu dedans.',
+      body: function () {
+        return '<div class="fiche">Témoin : <b>Mimi Geignarde</b>, fantôme · Lieu : toilettes du deuxième étage, fermées aux élèves</div>' +
+        q('Mimi Geignarde', '« Oh, quelqu\'un qui vient me voir ! Personne ne vient jamais, sauf pour pleurer à ma place. »') +
+        q('Mimi Geignarde', '« Hier soir, une fille rousse est entrée. Elle serrait un petit carnet noir. Elle avait les yeux vides, comme endormie. »') +
+        q('Mimi Geignarde', '« Elle a parlé au lavabo. Pas en français. Un sifflement, un chuintement, comme un serpent. Le lavabo s\'est ouvert, et elle a glissé dedans. »') +
+        q('Mimi Geignarde', '« Je n\'ai retenu qu\'un mot pour cette langue : le fourchelang. Et ce n\'était pas elle qui choisissait ses mots, ça se voyait. »') +
+        '<p class="next">Retournez lire la dernière page du journal de Ginny. Le mot du robinet l\'ouvre.</p>';
+      } },
+    { id: 'dortoirs', name: 'Dortoirs de Gryffondor', lines: ['Dortoirs', 'Gryffon-', 'dor'], x: 260, y: 150, w: 80, h: 170,
+      hint: 'Le carnet noir de la pochette porte un mot gravé sur sa couverture.',
+      note: 'Le journal de Ginny : quelqu\'un lui répond dans le carnet et la pousse à descendre sous le château.',
+      body: function () {
+        var p3 = !!S.pages.p3, p4 = !!S.pages.p4;
+        return '<div class="fiche">Témoin : <b>Colin Crivey</b>, élève de deuxième année<br>Alibi déclaré : chambre noire, photos en cours de développement · <b>tampon de 23 h 12 sur un cliché</b></div>' +
+        q('C. Crivey', '« Enquêtrice ! Je peux faire une photo ? Non ? D\'accord. »') +
+        q('C. Crivey', '« J\'ai vu Ginny hier. Elle n\'arrêtait pas d\'écrire dans un petit carnet noir. Quand je lui ai demandé ce que c\'était, elle l\'a caché comme si je voulais le lui voler. »') +
+        q('C. Crivey', '« Après le dîner, je suis allé développer mes photos. Il y avait de l\'eau partout au deuxième étage, près des toilettes de Mimi. Sur mon cliché, il y a une flaque, et un carnet noir qui flotte dedans. »') +
+        '<div class="journal"><h3>Journal de Ginny</h3><p class="small" style="margin:0;color:#b89b68">Carnet noir retrouvé dans les affaires de la disparue. Quatre pages lisibles.</p>' +
+        '<div class="page"><div class="date">Page 1 · 20 novembre</div><p class="hw">Cher journal, personne ne m\'écoute ici. J\'ai onze ans et je me sens minuscule. Maman m\'a dit d\'écrire pour me sentir moins seule.</p><p class="rep">Je t\'écoute, Ginny. Raconte-moi tout. Je suis là.</p></div>' +
+        '<div class="page"><div class="date">Page 2 · 28 novembre</div><p class="hw">Je me suis réveillée avec des plumes dans les cheveux et de la boue sur mes chaussures. Je ne sais pas pourquoi. J\'ai peur. T. dit que ce n\'est rien.</p><p class="rep">N\'en parle à personne. Ce n\'est pas ta faute.</p></div>' +
+        pageHtml('p3', 'Page 3', p3, '<div class="date">Page 3 · 30 novembre</div><p class="hw">T. m\'a parlé d\'un monstre qui dort sous le château. L\'entrée serait dans les toilettes du deuxième étage, derrière un robinet. Il m\'a dit que je serais utile.</p><p class="rep">Fais-moi confiance. Bientôt, tu descendras.</p>', 'Cette page est collée. Un mot, trouvé dans la page précédente, la décolle.') +
+        pageHtml('p4', 'Page 4', p4, '<div class="date">Page 4 · 1<sup>er</sup> décembre, tard</div><p class="hw">T. m\'a dit son nom entier : Tom Elvis Jedusor. C\'est notre secret. Je vais descendre cette nuit. Il dit qu\'il faut parler à l\'entrée dans la langue des serpents. Je ne sais pas la parler. Il dit que je saurai.</p><p class="rep">Plus qu\'un pas, Ginny.</p>', 'Dernière page, scellée. Le mot du robinet de Mimi la décolle.') +
+        '</div>';
+      } },
+    { id: 'hagrid', name: 'Cabane de Hagrid', lines: ['Cabane de', 'Hagrid'], x: 20, y: 270, w: 120, h: 90,
+      hint: 'Dans la coupure de presse du dossier papier, un mot de quatre lettres revient. Il désigne des animaux de basse-cour.',
+      note: 'Hagrid n\'a aucun témoin. Mais Lockhart rôdait près de sa cabane avec une lanterne et se vante d\'un sortilège d\'Oubli.',
+      body: function () {
+        return '<div class="fiche">Suspect : <b>Rubeus Hagrid</b>, garde-chasse<br>Alibi déclaré : dans sa cabane toute la nuit · <b>aucun témoin, hormis son chien</b></div>' +
+        q('R. Hagrid', '« J\'ai rien fait, je vous le dis tout de suite. On m\'a déjà accusé à tort, y a longtemps, et j\'aime pas qu\'on revienne frapper à ma porte. »') +
+        q('R. Hagrid', '« Cette nuit-là ? J\'étais ici. Mes coqs ont été retrouvés morts, tous, et j\'ai passé des heures à les ramasser. Qui ferait ça ? »') +
+        q('R. Hagrid', '« Par contre, y a une chose. Le professeur Lockhart est passé hier soir avec sa lanterne, pour me donner des conseils sur mes bêtes. Il a rien dit d\'utile, mais il m\'a répété trois fois que le meilleur sortilège du monde, c\'est l\'Oubli. Fier comme un hippogriffe, il était. »') +
+        '<p class="next">Un sortilège d\'Oubli, et un professeur qui prétendait ne pas avoir quitté son bureau. Allez lui rendre visite. Le nom du sortilège ouvre sa porte.</p>';
+      } },
+    { id: 'chambre', name: 'La Chambre', lines: ['La Chambre'], x: 20, y: 390, w: 320, h: 90,
+      hint: 'Mimi a prononcé le nom d\'une langue. Un seul mot.',
+      note: 'La Chambre : l\'heure de l\'accusation.',
+      body: function () {
+        if (S.solved) { return verdictHtml(true, true); }
+        return '<div class="fiche">Pièce : <b>La Chambre</b> · Statut : <b>dernière étape</b></div>' +
+        '<p>Le lavabo s\'est ouvert devant vous. Vous avez tous les éléments. Il est temps de désigner le responsable de la disparition de Ginevra Weasley, et de justifier votre choix.</p>' +
+        '<form id="f-accuse" autocomplete="off">' +
+        '<fieldset><legend>Qui est responsable ?</legend>' +
+        opt('s', 'hagrid', 'Rubeus Hagrid') + opt('s', 'draco', 'Draco Malefoy') + opt('s', 'lockhart', 'Gilderoy Lockhart') + opt('s', 'colin', 'Colin Crivey') + opt('s', 'journal', 'L\'auteur des réponses dans le journal') +
+        '</fieldset>' +
+        '<fieldset><legend>Quelle preuve est la plus décisive ?</legend>' +
+        opt('p', 'a', 'L\'alibi sans témoin de Hagrid') + opt('p', 'b', 'Le sortilège d\'Oubli de Lockhart') + opt('p', 'c', 'Le carnet qui répondait à Ginny et lui disait où descendre') + opt('p', 'd', 'Les emprunts de Draco à la bibliothèque') +
+        '</fieldset>' +
+        '<button type="submit">Déposer l\'accusation</button><p class="err" id="accuse-err" role="alert"></p></form>' +
+        '<div id="verdict"></div>';
+      } }
+  ];
+
+  function opt(name, val, label) {
+    return '<label class="opt"><input type="radio" name="' + name + '" value="' + val + '"><span>' + label + '</span></label>';
+  }
+  function pageHtml(key, label, unlocked, content, lockedText) {
+    if (unlocked) { return '<div class="page">' + content + '</div>'; }
+    return '<div class="page lockedpage"><div class="date">' + label + ' · scellée</div><p>' + lockedText + '</p>' +
+      '<form class="code" data-page="' + key + '" autocomplete="off"><label class="lbl" for="pg-' + key + '" style="color:#b89b68">Mot de passe</label>' +
+      '<input type="text" id="pg-' + key + '" autocapitalize="characters" spellcheck="false"><button type="submit">Décoller</button><p class="err" role="alert"></p></form></div>';
+  }
+  function verdictHtml(good, rightSuspect) {
+    if (good) {
+      return '<div class="verdict good"><span class="stamp" style="color:#3f6b34;border-color:#3f6b34">Affaire résolue</span>' +
+        '<h3>Accusation validée</h3>' +
+        '<p>Vous avez vu juste. Le journal n\'était pas un simple carnet. Il contenait l\'esprit d\'un ancien élève, Tom Elvis Jedusor, qui manipulait Ginny de l\'intérieur depuis des semaines : il répondait à ses confidences, l\'isolait, puis dirigeait ses pas. Ginny a été conduite sous le château par la voix qui lui répondait, pas par un des suspects.</p>' +
+        '<p>Le Bureau des Aurors vous félicite, Enquêtrice Migné.</p>' +
+        '<p class="next">Un dernier élément n\'apparaît dans aucun dossier. Il est entre les mains de la personne qui vous a remis cette pochette. Allez la voir.</p></div>';
+    }
+    return '<div class="verdict bad"><h3>Accusation rejetée</h3><p>' +
+      (rightSuspect ? 'Vous tenez le bon coupable, mais la preuve choisie ne le désigne pas. Relisez le journal.' : 'Le dossier ne tient pas contre cette personne. Relisez votre carnet d\'indices et les alibis.') +
+      '</p></div>';
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var current = null;
+
+  function show(view) {
+    ['v-portal', 'v-oath', 'v-app'].forEach(function (id) { $(id).hidden = (id !== view); });
+    window.scrollTo(0, 0);
+  }
+  function route() {
+    if (!S.portal) { show('v-portal'); return; }
+    if (!S.sworn) { show('v-oath'); return; }
+    show('v-app'); drawMap(); drawNotes(); drawProgress();
+  }
+
+  function stepShape(i) {
+    return '<ellipse cx="0" cy="0" rx="3.4" ry="1.7"/><ellipse cx="-4.6" cy="0" rx="1.6" ry="1.2"/>';
+  }
+  function walker(path, dur, n, label) {
+    var out = '<g class="walker">';
+    for (var i = 0; i < n; i++) {
+      out += '<g style="fill:var(--ink-soft)" opacity="' + (0.7 - i * 0.12).toFixed(2) + '">' + stepShape(i) +
+        '<animateMotion dur="' + dur + 's" begin="-' + (i * 1.1).toFixed(1) + 's" repeatCount="indefinite" rotate="auto" path="' + path + '"/></g>';
+    }
+    if (label) {
+      out += '<text class="walker-label" x="0" y="-5">' + label + '<animateMotion dur="' + dur + 's" begin="0s" repeatCount="indefinite" path="' + path + '"/></text>';
+    }
+    return out + '</g>';
+  }
+
+  function drawMap() {
+    var s = '<svg class="map" viewBox="0 0 360 500" role="group" aria-label="Plan du château, sept pièces">' +
+      '<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" style="stroke:var(--ink-soft)" stroke-width="1" opacity=".4"/></pattern></defs>' +
+      '<path class="corr" d="M115 120 V135 M285 120 V135 M80 135 H300 M80 135 V150 M200 135 V150 M300 135 V150 M80 240 V270 M200 240 V390 M300 320 V390 M80 360 V390"/>';
+    ZONES.forEach(function (z) {
+      var open = !!S.open[z.id];
+      var cx = z.x + z.w / 2, cy = z.y + z.h / 2;
+      s += '<g class="zone' + (current === z.id ? ' sel' : '') + '" data-zone="' + z.id + '" tabindex="0" role="button" aria-label="' + (open ? z.name : 'Pièce verrouillée') + '">' +
+        '<rect class="room' + (open ? '' : ' locked') + '" x="' + z.x + '" y="' + z.y + '" width="' + z.w + '" height="' + z.h + '" rx="3"/>';
+      if (open) {
+        var n = z.lines.length, lh = 13, y0 = cy - ((n - 1) * lh) / 2 + 4;
+        z.lines.forEach(function (ln, i) { s += '<text class="rl" x="' + cx + '" y="' + (y0 + i * lh) + '">' + ln + '</text>'; });
+      } else {
+        s += '<text class="rq" x="' + cx + '" y="' + (cy + 8) + '">?</text>';
+      }
+      s += '</g>';
+    });
+    s += walker('M115 122 V135 H300 V145 V135 H80 V245 V135 H115 Z', 28, 5, 'A. Rusard');
+    s += walker('M50 135 H325 H50', 22, 4, 'Mrs Norris');
+    s += walker('M200 250 V380 V250', 14, 4, '');
+    s += '<g class="compass" transform="translate(330 500)"><text x="0" y="-4">N</text></g>';
+    s += '</svg>';
+    $('map').innerHTML = s;
+  }
+
+  function drawProgress() {
+    var h = '';
+    ZONES.forEach(function (z) { h += '<i class="' + (S.open[z.id] ? 'on' : '') + '"></i>'; });
+    $('progress').innerHTML = h;
+  }
+  function drawNotes() {
+    var items = ZONES.filter(function (z) { return S.open[z.id]; });
+    var h = '<summary>Carnet de l\'enquêtrice (' + items.length + ' sur ' + ZONES.length + ')</summary><ul>';
+    items.forEach(function (z) { h += '<li><b>' + z.name + '.</b> ' + z.note + '</li>'; });
+    $('notes').innerHTML = h + '</ul>';
+  }
+
+  function openZone(id, scroll) {
+    var z = ZONES.filter(function (x) { return x.id === id; })[0];
+    if (!z) return;
+    current = id;
+    drawMap();
+    var h;
+    if (S.open[id]) {
+      h = '<div class="sheet"><div class="zhead"><h2>' + z.name + '</h2><span class="tag">Pièce examinée</span></div>' + z.body() + '</div>';
+    } else {
+      h = '<div class="sheet"><div class="zhead"><h2>Pièce verrouillée</h2><span class="tag">Code requis</span></div>' +
+        '<p>Cette pièce reste fermée tant que vous n\'avez pas le bon code.</p><p class="hint">' + z.hint + '</p>' +
+        '<form class="code" data-zone-form="' + id + '" autocomplete="off"><label class="lbl" for="zc-' + id + '">Code</label>' +
+        '<input type="text" id="zc-' + id + '" autocapitalize="characters" spellcheck="false"><button type="submit">Déverrouiller</button><p class="err" role="alert"></p></form></div>';
+    }
+    $('panel').innerHTML = h;
+    $('maphint').hidden = true;
+    if (scroll) { $('panel').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  }
+
+  /* Événements */
+  $('f-portal').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = $('portal-code').value;
+    if (check('portal', v)) { S.portal = true; save(); route(); }
+    else { $('portal-err').textContent = 'Accès refusé. Relisez l\'énigme de votre lettre.'; }
+  });
+  $('b-oath').addEventListener('click', function () { S.sworn = true; save(); route(); });
+
+  $('map').addEventListener('click', function (e) {
+    var g = e.target.closest ? e.target.closest('.zone') : null;
+    if (g) openZone(g.getAttribute('data-zone'), true);
+  });
+  $('map').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') {
+      var g = e.target.closest ? e.target.closest('.zone') : null;
+      if (g) { e.preventDefault(); openZone(g.getAttribute('data-zone'), true); }
+    }
+  });
+
+  $('panel').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, err = f.querySelector('.err');
+    var zid = f.getAttribute('data-zone-form');
+    var pg = f.getAttribute('data-page');
+    if (zid) {
+      var val = f.querySelector('input').value;
+      if (check(zid, val)) { S.open[zid] = true; save(); drawProgress(); drawNotes(); openZone(zid, false); }
+      else { err.textContent = 'Ce code n\'ouvre rien ici.'; }
+    } else if (pg) {
+      var v2 = f.querySelector('input').value;
+      if (check(pg, v2)) { S.pages[pg] = true; save(); openZone('dortoirs', false); }
+      else { err.textContent = 'Le papier ne se décolle pas. Ce n\'est pas le bon mot.'; }
+    } else if (f.id === 'f-accuse') {
+      var s = f.querySelector('input[name="s"]:checked'), p = f.querySelector('input[name="p"]:checked');
+      if (!s || !p) { $('accuse-err').textContent = 'Choisissez un responsable et une preuve.'; return; }
+      var rightS = s.value === 'journal';
+      if (rightS && p.value === 'c') { S.solved = true; save(); openZone('chambre', false); $('panel').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      else { $('accuse-err').textContent = ''; $('verdict').innerHTML = verdictHtml(false, rightS); }
+    }
+  });
+
+  var armed = false;
+  $('b-reset').addEventListener('click', function () {
+    if (!armed) { armed = true; this.textContent = 'Confirmer : tout effacer ?'; return; }
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    S = { portal: false, sworn: false, open: { salle: true }, pages: {}, solved: false };
+    armed = false; this.textContent = 'Effacer ma progression'; current = null; $('panel').innerHTML = ''; $('maphint').hidden = false; $('portal-code').value = '';
+    route();
+  });
+
+  route();
+})();
+</script>
+
+</body></html>
